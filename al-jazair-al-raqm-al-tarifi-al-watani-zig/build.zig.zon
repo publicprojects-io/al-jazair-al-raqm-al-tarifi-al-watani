@@ -1,0 +1,16 @@
+.{
+    .name = .al_jazair_al_raqm_al_tarifi_al,
+    .version = "0.1.0",
+    .fingerprint = 0x37d9a8ee605a35c3, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "spec",
+        "README.md",
+        "LICENSE.md",
+        "LICENSES",
+    },
+}

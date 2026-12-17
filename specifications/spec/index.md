@@ -1,7 +1,7 @@
 ---
 title: "Specification: National Identification Number (NIN) (Algeria)"
 identifier: al-jazair-al-raqm-al-tarifi-al-watani
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | National Identification Number (NIN) — الرقم التعريفي الوطني الوحيد / Numéro d'identification national (NIN) |
 | Country | Algeria (الجزائر (al-Jazāʾir)), ISO 3166 code `DZ` |
 | Slug | `al-jazair-al-raqm-al-tarifi-al-watani` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`al-jazair-al-raqm-al-tarifi-al-watani`](https://github.com/publicprojects-io/al-jazair-al-raqm-al-tarifi-al-watani/tree/main/implementations/rust) (Rust) |
 

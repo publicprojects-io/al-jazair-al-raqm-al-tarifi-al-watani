@@ -35,7 +35,7 @@ Add the package to the dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:al_jazair_al_raqm_al_tarifi_al_watani, "~> 0.1.0"}
+    {:al_jazair_al_raqm_al_tarifi_al_watani, "~> 0.1.1"}
   ]
 end
 ```

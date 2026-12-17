@@ -1,7 +1,7 @@
 defmodule PublicProjects.AlJazairAlRaqmAlTarifiAlWatani.MixProject do
   use Mix.Project
 
-  @version "0.1.0"
+  @version "0.1.1"
   @source_url "https://github.com/publicprojects-io/al-jazair-al-raqm-al-tarifi-al-watani"
   @package_url "https://github.com/publicprojects-io/al-jazair-al-raqm-al-tarifi-al-watani/tree/main/implementations/elixir"
 

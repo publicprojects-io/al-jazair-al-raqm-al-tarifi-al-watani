@@ -1,7 +1,7 @@
 ---
 title: "Format: National Identification Number (NIN) (Algeria)"
 identifier: al-jazair-al-raqm-al-tarifi-al-watani
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

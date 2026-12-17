@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::al_jazair_al
 include(FetchContent)
 FetchContent_Declare(al_jazair_al_raqm_al_tarifi_al_watani
   GIT_REPOSITORY https://github.com/publicprojects-io/al-jazair-al-raqm-al-tarifi-al-watani.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(al_jazair_al_raqm_al_tarifi_al_watani)
 target_link_libraries(your_target PRIVATE publicprojects::al_jazair_al_raqm_al_tarifi_al_watani)

@@ -1,0 +1,39 @@
+{
+  "identifier": "al-jazair-al-raqm-al-tarifi-al-watani",
+  "crate": "al-jazair-al-raqm-al-tarifi-al-watani",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "109001601234560012",
+      "expected": "Ok",
+      "compact": "109001601234560012"
+    },
+    {
+      "id": "TV-2",
+      "input": "10900160123456001",
+      "expected": "Length",
+      "compact": "10900160123456001"
+    },
+    {
+      "id": "TV-3",
+      "input": "§09001601234560012",
+      "expected": "Characters",
+      "compact": "§09001601234560012"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "109001601234560012",
+      "compact": "109001601234560012"
+    }
+  ]
+}
